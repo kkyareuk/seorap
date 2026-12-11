@@ -3878,3 +3878,12 @@ window.SEORAP_DATA.updates.unshift({project:'서랍마을',section:'release',sub
 window.SEORAP_DATA.tasks.unshift({project:'꺄륵 개인홈',section:'release',subsection:'web',id:'kkyareuk-home-v253',completed:true,title:'v2.5.3 · 세드릭 디고리 배려 추가',summary:'해리포터 세드릭 디고리 추가. 기존 전체 데이터 보존 및 스크립트 검증.'});
 window.SEORAP_DATA.updates.unshift({project:'꺄륵 개인홈',section:'release',subsection:'web',version:'2.5.3',date:'2026-12-11',title:'배려리스트 추가',items:['해리포터 세드릭 디고리 추가','기존 배려 항목·캐릭터 데이터 보존 확인']});
 window.SEORAP_DATA.documents.unshift({project:'꺄륵 개인홈',section:'release',subsection:'web',id:'kkyareuk-home-v253-notes',title:'v2.5.3 버전·업데이트 내용',content:'2026-12-11: 배려리스트에 해리포터 세드릭 디고리를 추가했습니다. 전체 데이터 비교로 기존 항목 변경 없음과 중복 없음 확인. JavaScript 구문 검증 완료.'});
+
+// Standalone character lobby: separate from the deployed personal homepage.
+window.SEORAP_DATA.projects.push({id:'character-lobby',name:'꺄륵 캐릭터 로비',description:'새 갠홈 · 게임 로비형 반응형 디자인 시안'});
+window.SEORAP_DATA.tasks.unshift(
+  {project:'꺄륵 캐릭터 로비',section:'release',subsection:'web',id:'character-lobby-v010',completed:true,title:'v0.1.0 · 새 GitHub 저장소와 반응형 로비',summary:'비공개 kkyareuk/character-lobby main 2409dbc. 고정 5메뉴·랜덤 정적 캐릭터·대사·전용 테마·세계관·배려검색. 기존13명/68항목 읽기 이전. PC·모바일·가로화면 검증. 기존 사이트 유지, 새 사이트 배포 없음. 실제 Live2D 미연결.'},
+  {project:'꺄륵 캐릭터 로비',section:'art',subsection:'ui',group:'menu-ui',id:'character-lobby-final-art',completed:false,title:'로비 캐릭터·스탠딩·배경 디자인 확정',summary:'메인 캐릭터와 투명 스탠딩 또는 Live2D 모델, 배경과 메뉴 그림을 선정. 현재는 기존 초상화와 임시 배경.'},
+  {project:'꺄륵 캐릭터 로비',section:'documents',subsection:'planning',id:'character-lobby-live2d-pairs',completed:false,title:'Live2D 연결·페어별 독립 디자인',summary:'사용 허락된 모델·표정·모션과 SDK 조건 확인 후 연결. 기본 AU 관계 소개에서 페어별 독립 화면과 AU별 디자인으로 확장. 도메인·상용 제작 툴은 추후 별도 요청 범위.'}
+);
+window.SEORAP_DATA.documents.unshift({project:'꺄륵 캐릭터 로비',section:'release',subsection:'web',id:'character-lobby-v010-notes',title:'v0.1.0 버전·업데이트 내용',description:'2026-12-11 · 신규 비공개 저장소 · 미배포',content:'새 저장소: https://github.com/kkyareuk/character-lobby\nmain: 2409dbc\n화면 전체 스크롤 없는 모바일/PC 로비. 홈·내 소개·캐릭터/페어·배려리스트·링크. 정적 초상화 랜덤·대사·기본 AU 관계/연표·테마·세계관 필터·배려검색 구현. 1440×900,390×844,320×568,844×390 화면과 실제 메뉴/검색 검증. Live2D·페어별 독립 아트는 준비 중. 기존 배포 갠홈 수정 없음. 상세 기록: docs/character-lobby-v010.md'});
