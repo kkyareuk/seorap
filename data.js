@@ -3951,3 +3951,8 @@ window.SEORAP_DATA.documents.unshift({"project":"꺄륵 캐릭터 로비","secti
 window.SEORAP_DATA.tasks.unshift({"project":"꺄륵 개인홈","section":"release","subsection":"web","title":"v2.5.5 · 괴담출근 브라운 추가","id":"kkyareuk-home-v255","completed":true,"summary":"배려리스트 괴담출근 항목에 기존 J3를 유지하고 브라운을 추가했습니다."});
 window.SEORAP_DATA.updates.unshift({"project":"꺄륵 개인홈","section":"release","subsection":"web","title":"v2.5.5 · 괴담출근 브라운 추가","date":"2026-12-24","version":"2.5.5","items":["배려리스트 괴담출근 항목에 기존 J3를 유지하고 브라운을 추가했습니다."]});
 window.SEORAP_DATA.documents.unshift({"project":"꺄륵 개인홈","section":"release","subsection":"web","title":"v2.5.5 · 괴담출근 브라운 추가","id":"kkyareuk-home-v255-notes","content":"배려리스트 괴담출근 항목에 기존 J3를 유지하고 브라운을 추가했습니다."});
+
+window.SEORAP_DATA.projects.push({id:"moodpin",name:"무드핀",description:"그림 자료와 색을 모아 두는 개인 무드보드"});
+window.SEORAP_DATA.tasks.unshift({"project":"무드핀","section":"release","subsection":"web","title":"v1.0.0 · 개인 무드보드와 색 추출","id":"moodpin-v100","completed":true,"summary":"PC와 태블릿에서 이미지·메모·링크와 팔레트를 동기화합니다. 그림을 끌어 놓거나 붙여넣고, 두 손가락으로 화면을 확대할 수 있습니다. 스포이드로 색을 저장하고 HEX 코드를 복사할 수 있습니다. X 게시물은 원문 링크로 보관합니다."});
+window.SEORAP_DATA.updates.unshift({"project":"무드핀","section":"release","subsection":"web","title":"v1.0.0 · 개인 무드보드와 색 추출","version":"1.0.0","date":"2026-12-24","items":["PC와 태블릿에서 이미지·메모·링크와 팔레트를 동기화합니다.","그림을 끌어 놓거나 붙여넣고, 두 손가락으로 화면을 확대할 수 있습니다.","스포이드로 색을 저장하고 HEX 코드를 복사할 수 있습니다. X 게시물은 원문 링크로 보관합니다."]});
+window.SEORAP_DATA.documents.unshift({"project":"무드핀","section":"release","subsection":"web","title":"v1.0.0 · 개인 무드보드와 색 추출","id":"moodpin-v100-doc","content":"PC와 태블릿에서 이미지·메모·링크와 팔레트를 동기화합니다.\n그림을 끌어 놓거나 붙여넣고, 두 손가락으로 화면을 확대할 수 있습니다.\n스포이드로 색을 저장하고 HEX 코드를 복사할 수 있습니다. X 게시물은 원문 링크로 보관합니다."});
