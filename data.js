@@ -4110,3 +4110,9 @@ window.SEORAP_DATA.projects.push({"id":"bread-ai","name":"정상 작동 중","de
 window.SEORAP_DATA.tasks.unshift({"project":"정상 작동 중","section":"release","subsection":"web","title":"v0.1.0 · 달토끼 빵집 프로토타입","id":"bread-ai-010","completed":true,"summary":"카메라 네 곳에서 단서를 수집하고 AI 광장과 전화로 달토끼 빵집을 동네 인지도 1위로 만듭니다. AI 결혼, 경쟁사 금고 털기, 북극 데이터센터 이전, 전력 독점과 군대 매수에 따라 결과가 바뀝니다. 성공 5종과 실패 3종, 자동 저장과 다시 플레이를 지원합니다."});
 window.SEORAP_DATA.updates.unshift({"project":"정상 작동 중","section":"release","subsection":"web","title":"v0.1.0 · 달토끼 빵집 프로토타입","version":"0.1.0","date":"2027-01-02","items":["카메라 네 곳에서 단서를 수집하고 AI 광장과 전화로 달토끼 빵집을 동네 인지도 1위로 만듭니다.","AI 결혼, 경쟁사 금고 털기, 북극 데이터센터 이전, 전력 독점과 군대 매수에 따라 결과가 바뀝니다.","성공 5종과 실패 3종, 자동 저장과 다시 플레이를 지원합니다."]});
 window.SEORAP_DATA.documents.unshift({"project":"정상 작동 중","section":"release","subsection":"web","title":"v0.1.0 · 달토끼 빵집 프로토타입","id":"bread-ai-010-doc","content":"카메라 네 곳에서 단서를 수집하고 AI 광장과 전화로 달토끼 빵집을 동네 인지도 1위로 만듭니다.\nAI 결혼, 경쟁사 금고 털기, 북극 데이터센터 이전, 전력 독점과 군대 매수에 따라 결과가 바뀝니다.\n성공 5종과 실패 3종, 자동 저장과 다시 플레이를 지원합니다."});
+
+window.SEORAP_DATA.tasks.unshift({"project": "갈피", "section": "release", "subsection": "web", "title": "v0.24.1 · 네리네 청록색 머리 복원", "id": "galpi-v0241", "completed": true, "summary": "크로네리 표지 8장에서 네리네의 머리색을 차분한 짙은 청록색으로 조정했습니다. 기존 작품의 표지 선택은 그대로 유지됩니다."});
+
+window.SEORAP_DATA.updates.unshift({"project": "갈피", "section": "release", "subsection": "web", "title": "v0.24.1 · 네리네 청록색 머리 복원", "version": "0.24.1", "date": "2027-01-02", "items": ["크로네리 표지 8장에서 네리네의 머리색을 차분한 짙은 청록색으로 조정했습니다. 기존 작품의 표지 선택은 그대로 유지됩니다."]});
+
+window.SEORAP_DATA.documents.unshift({"project": "갈피", "section": "release", "subsection": "web", "title": "v0.24.1 · 네리네 청록색 머리 복원", "id": "galpi-v0241-doc", "content": "크로네리 표지 8장에서 네리네의 머리색을 차분한 짙은 청록색으로 조정했습니다. 기존 작품의 표지 선택은 그대로 유지됩니다."});
